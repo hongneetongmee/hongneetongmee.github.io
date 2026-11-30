@@ -928,5 +928,20 @@
    "shopee": "118"
   },
   "checked": "24 พ.ย."
+ },
+ {
+  "n": 64,
+  "name": "YTL ปัตตาเลี่ยนตัดขนเท้า สัตว์เลี้ยง",
+  "cat": "สัตว์เลี้ยง",
+  "img": "https://sg-test-11.slatic.net/p/20a749916a34c072dc43fca71f13b894.jpg",
+  "links": {
+   "lazada": "https://s.lazada.co.th/s.0ZO9gK?t=p-i5ZkwoG-sNWYfBr&sub_id1=n64&sub_id2=lp",
+   "shopee": "https://s.shopee.co.th/an_redir?origin_link=https%3A%2F%2Fshopee.co.th%2Fproduct%2F327068445%2F29508600679&affiliate_id=15347810016&sub_id=n64-lp"
+  },
+  "prices": {
+   "lazada": "79",
+   "shopee": "77"
+  },
+  "checked": "24 พ.ย."
  }
 ]
